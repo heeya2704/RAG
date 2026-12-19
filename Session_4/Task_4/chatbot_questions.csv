@@ -1,0 +1,11 @@
+question_id,question,in_handbook,expected_keyword
+1,What is the annual tuition fee for the Foundation Science and Mathematics Batch?,True,"Rs 48,000"
+2,What happens if a student's mobile phone rings during instruction?,True,48 hours
+3,What is the minimum monthly attendance required in laboratory practice sessions?,True,90 percent
+4,How many marks are deducted for a wrong multiple-choice response in Monthly Cumulative Tests?,True,1 mark
+5,Between what dates is the monsoon alert window for live Zoom transitions?,True,15 July 2026
+6,What percentage tuition refund is granted for withdrawals between day 8 and day 21?,True,50 percent
+7,"For Doubt Clearing Classes, by what time on Tuesday must students book one-on-one mentor slots?",True,1:00 PM
+8,Does Pragati Pinnacle Academy provide hostel accommodation or bus transport?,False,Not in the handbook.
+9,What is the dress code color for Friday practical exams?,False,Not in the handbook.
+10,Who is the Principal Director of Pragati Pinnacle Academy?,False,Not in the handbook.

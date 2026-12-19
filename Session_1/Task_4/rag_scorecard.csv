@@ -1,0 +1,4 @@
+method,correct,total,accuracy_pct
+Plain LLM (No Context),1,8,12.5
+Prompt Engineering Only,0,8,0.0
+Keyword RAG (Top-2 Lines),8,8,100.0

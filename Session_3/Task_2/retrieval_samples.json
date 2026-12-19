@@ -1,0 +1,110 @@
+[
+  {
+    "question": "How much is the late fee per day after the 10th?",
+    "section_filter": null,
+    "results": [
+      {
+        "chunk_id": "chunk_002",
+        "section": "1. Fees and Payment Schedule",
+        "text": "1,500 applies to all new admissions. Payments made after the 10th of the due month attract a late fee of Rs 100 per day up to a maximum penalty of Rs 1,500. Digital receipts are issued via UPI, NEFT, or debit card at the front desk between 9:00 AM and 5:30 PM.",
+        "distance": 0.39866
+      },
+      {
+        "chunk_id": "chunk_011",
+        "section": "6. Refund Policy",
+        "text": "Students who withdraw admission within 7 calendar days of their first attended class are eligible for an 80 percent refund of the paid tuition fee, excluding the Rs 1,500 registration charge and Rs 2,000 toward distributed study books. Withdrawals requested between day 8 and day 21 qualify for a 50 percent tuition refund. No fee refund is granted after 21 calendar days from the first class under any circumstances. To initiate a refund, parents must submit a signed withdrawal form along with the original fee receipt and student ID card at the accounts office. Approved refunds are processed exclusively via",
+        "distance": 0.598316
+      },
+      {
+        "chunk_id": "chunk_012",
+        "section": "6. Refund Policy",
+        "text": "along with the original fee receipt and student ID card at the accounts office. Approved refunds are processed exclusively via NEFT bank transfer within 15 working days of form verification.",
+        "distance": 0.679412
+      }
+    ]
+  },
+  {
+    "question": "When is the Online Doubt Clinic held on Sundays?",
+    "section_filter": null,
+    "results": [
+      {
+        "chunk_id": "chunk_013",
+        "section": "7. Doubt Clearing Classes",
+        "text": "Dedicated Doubt Clearing Classes are held every Wednesday and Friday from 4:00 PM to 6:30 PM in Room 204 and Room 206. Each student may book up to two 20-minute one-on-one mentor slots per week through the campus desk before 1:00 PM on Tuesday. Additionally, a 90-minute Online Doubt Clinic runs every Sunday evening from 7:00 PM to 8:30 PM for students preparing outstation or revising past chapters. Subject faculty maintain an online question log where uploaded problem photos receive written step-by-step solutions within 24 hours. Before every Monthly Cumulative Test, a special 3-hour Open Doubt Marathon is organized on",
+        "distance": 0.353644
+      },
+      {
+        "chunk_id": "chunk_014",
+        "section": "7. Doubt Clearing Classes",
+        "text": "written step-by-step solutions within 24 hours. Before every Monthly Cumulative Test, a special 3-hour Open Doubt Marathon is organized on the preceding Friday from 3:00 PM to 6:00 PM.",
+        "distance": 0.521181
+      },
+      {
+        "chunk_id": "chunk_010",
+        "section": "5. Holidays and Academic Calendar",
+        "text": "transition immediately to live Zoom sessions using the same batch schedule. No compensatory holidays are granted for unscheduled personal travel during active test weeks.",
+        "distance": 0.59386
+      }
+    ]
+  },
+  {
+    "question": "What happens during heavy-rain closures in monsoon?",
+    "section_filter": null,
+    "results": [
+      {
+        "chunk_id": "chunk_009",
+        "section": "5. Holidays and Academic Calendar",
+        "text": "The 2026-2027 academic session begins on 1 June 2026 and concludes with final revision marathons on 20 February 2027. The institute observes scheduled closures on 15 August 2026 for Independence Day, 2 October 2026 for Gandhi Jayanti, 19 October 2026 to 24 October 2026 for the Diwali mid-term break, 25 December 2026 for Christmas, and 26 January 2027 for Republic Day. During the monsoon alert window between 15 July 2026 and 15 August 2026, heavy-rain closures announced before 6:00 AM transition immediately to live Zoom sessions using the same batch schedule. No compensatory holidays are granted for unscheduled personal travel",
+        "distance": 0.551394
+      },
+      {
+        "chunk_id": "chunk_013",
+        "section": "7. Doubt Clearing Classes",
+        "text": "Dedicated Doubt Clearing Classes are held every Wednesday and Friday from 4:00 PM to 6:30 PM in Room 204 and Room 206. Each student may book up to two 20-minute one-on-one mentor slots per week through the campus desk before 1:00 PM on Tuesday. Additionally, a 90-minute Online Doubt Clinic runs every Sunday evening from 7:00 PM to 8:30 PM for students preparing outstation or revising past chapters. Subject faculty maintain an online question log where uploaded problem photos receive written step-by-step solutions within 24 hours. Before every Monthly Cumulative Test, a special 3-hour Open Doubt Marathon is organized on",
+        "distance": 0.849084
+      },
+      {
+        "chunk_id": "chunk_014",
+        "section": "7. Doubt Clearing Classes",
+        "text": "written step-by-step solutions within 24 hours. Before every Monthly Cumulative Test, a special 3-hour Open Doubt Marathon is organized on the preceding Friday from 3:00 PM to 6:00 PM.",
+        "distance": 0.857409
+      }
+    ]
+  },
+  {
+    "question": "What is the refund percentage between day 8 and day 21?",
+    "section_filter": "6. Refund Policy",
+    "results": [
+      {
+        "chunk_id": "chunk_011",
+        "section": "6. Refund Policy",
+        "text": "Students who withdraw admission within 7 calendar days of their first attended class are eligible for an 80 percent refund of the paid tuition fee, excluding the Rs 1,500 registration charge and Rs 2,000 toward distributed study books. Withdrawals requested between day 8 and day 21 qualify for a 50 percent tuition refund. No fee refund is granted after 21 calendar days from the first class under any circumstances. To initiate a refund, parents must submit a signed withdrawal form along with the original fee receipt and student ID card at the accounts office. Approved refunds are processed exclusively via",
+        "distance": 0.524101
+      },
+      {
+        "chunk_id": "chunk_012",
+        "section": "6. Refund Policy",
+        "text": "along with the original fee receipt and student ID card at the accounts office. Approved refunds are processed exclusively via NEFT bank transfer within 15 working days of form verification.",
+        "distance": 0.660155
+      }
+    ]
+  },
+  {
+    "question": "When do biometric gate scans close after batch start?",
+    "section_filter": "3. Attendance Policy",
+    "results": [
+      {
+        "chunk_id": "chunk_005",
+        "section": "3. Attendance Policy",
+        "text": "Pragati Pinnacle Academy mandates a minimum monthly attendance of 85 percent in lectures and 90 percent in laboratory practice sessions. Biometric thumbprint scans at the main gate close exactly 15 minutes after the scheduled batch start time; late arrivals beyond 15 minutes are marked absent for the first period. If a student remains absent for 3 consecutive days without prior written notice from a guardian, an automated SMS alert is sent to the registered mobile number. Medical leave requires a doctor's prescription and fitness certificate submitted within 5 working days of return. Students whose cumulative attendance falls below 75 percent",
+        "distance": 0.608317
+      },
+      {
+        "chunk_id": "chunk_006",
+        "section": "3. Attendance Policy",
+        "text": "doctor's prescription and fitness certificate submitted within 5 working days of return. Students whose cumulative attendance falls below 75 percent by 30 November 2026 are ineligible for scholarship awards and final mock board rank certificates.",
+        "distance": 0.780874
+      }
+    ]
+  }
+]

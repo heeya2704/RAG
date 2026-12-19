@@ -1,0 +1,9 @@
+qid,question,paraphrase_query,gold_keyword,top1_chunk_id,top2_chunk_id,top3_chunk_id,top1_score,hit_top1,hit_top3
+1,What is the early-bird tuition waiver before 15 May 2026?,False,"Rs 4,500",chunk_001,chunk_011,chunk_006,0.4916,True,True
+2,When does the Morning Scholar Batch meet?,False,7:15 AM to 10:15 AM,chunk_003,chunk_009,chunk_008,0.7252,True,True
+3,What is the minimum monthly attendance percentage in lectures?,False,85 percent,chunk_005,chunk_011,chunk_001,0.5491,True,True
+4,How many marks does the Monthly Cumulative Test carry?,False,180 marks,chunk_007,chunk_006,chunk_001,0.5659,True,True
+5,What are the dates for the Diwali mid-term break?,False,19 October 2026,chunk_009,chunk_014,chunk_010,0.5813,True,True
+6,When are Doubt Clearing Classes held in Room 204?,False,Wednesday and Friday,chunk_013,chunk_014,chunk_005,0.6729,True,True
+7,How can a student get their money back after leaving within 7 days?,True,80 percent,chunk_011,chunk_012,chunk_002,0.5992,True,True
+8,What happens if a student's cell phone makes noise during a lecture?,True,48 hours,chunk_003,chunk_005,chunk_011,0.2958,True,True

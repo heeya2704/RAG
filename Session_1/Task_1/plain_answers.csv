@@ -1,0 +1,9 @@
+question_id,question,expected_answer,model_answer
+1,What is the weekday closing time in PM at Narmada Super Kirana?,9:45,9:30
+2,How many rupees does a 5-kilogram bag of Sharbati wheat flour cost at Narmada Super Kirana?,245,unknown
+3,What is the first name of the store owner of Narmada Super Kirana?,Rameshwar,Ramesh
+4,How many rupees do Fortune sunflower oil 1-litre pouches cost from 14 August 2026 to 20 August 2026?,138,N/A
+5,Above how many rupees is home delivery free at Narmada Super Kirana?,499,499
+6,What percent discount do senior citizens receive every Wednesday morning at Narmada Super Kirana?,7,10%
+7,How many rupees does freshly ground turmeric powder in 200-gram jars cost at Narmada Super Kirana?,78,200
+8,Which complimentary item does Narmada Super Kirana give with every 2-kilogram pack of Wagh Bakri tea?,spoon,cup

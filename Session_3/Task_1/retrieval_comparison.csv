@@ -1,0 +1,4 @@
+method,top3_hits,total_questions,total_time_ms,avg_query_ms
+NumPy Dot Product,10,10,2.696,0.27
+FAISS IndexFlatIP,10,10,2.843,0.284
+ChromaDB,10,10,150.815,15.081
