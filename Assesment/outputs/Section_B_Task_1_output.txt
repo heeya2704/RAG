@@ -1,0 +1,24 @@
+=== Section B - Task 1: Structured Prompt Builder ===
+
+--- Test Case 1 ---
+[SYSTEM PROMPT]
+You are a food delivery customer support agent. Respond in a professional and helpful tone, acknowledge the customer's issue clearly, and keep every response under 80 words.
+
+[USER PROMPT]
+Customer Name: Aarav Mehta
+Order ID: FD-48219
+Issue Type: late delivery
+Please draft a helpful support reply addressing this ticket.
+
+--- Test Case 2 ---
+[SYSTEM PROMPT]
+You are a food delivery customer support agent. Respond in a professional and helpful tone, acknowledge the customer's issue clearly, and keep every response under 80 words.
+
+[USER PROMPT]
+Customer Name: Priya Nair
+Order ID: FD-49004
+Issue Type: missing item
+Please draft a helpful support reply addressing this ticket.
+
+--- Test Case 3 ---
+[VALIDATION ERROR] Unable to build prompt for FD-49512: Invalid issue_type 'damaged box'. Allowed values are: 'late delivery', 'missing item', 'wrong item'.

@@ -1,0 +1,42 @@
+=== Section B - Task 2: Few-Shot Complaint Classifier Prompt Builder ===
+
+--- Prompt 1 (Initial 4 Examples) ---
+Classify each food delivery customer complaint into exactly one category: 'Late Delivery', 'Wrong Item', 'Missing Item', 'Poor Quality'.
+
+Input: My biryani arrived 55 minutes after the promised time and the rider was still blocks away.
+Output: Late Delivery
+
+Input: I ordered a paneer tikka wrap, but the bag contained a chicken burger instead.
+Output: Wrong Item
+
+Input: The main curry bowl and two naans are there, yet the mango lassi I paid for is not in the bag.
+Output: Missing Item
+
+Input: The fries were completely soggy and the pizza tasted stale and burnt around the crust.
+Output: Poor Quality
+
+Input: The soup spilled everywhere inside the bag and the noodles were cold and clumped together.
+Output:
+
+--- Prompt 2 (After add_example, Now 5 Examples) ---
+Classify each food delivery customer complaint into exactly one category: 'Late Delivery', 'Wrong Item', 'Missing Item', 'Poor Quality'.
+
+Input: My biryani arrived 55 minutes after the promised time and the rider was still blocks away.
+Output: Late Delivery
+
+Input: I ordered a paneer tikka wrap, but the bag contained a chicken burger instead.
+Output: Wrong Item
+
+Input: The main curry bowl and two naans are there, yet the mango lassi I paid for is not in the bag.
+Output: Missing Item
+
+Input: The fries were completely soggy and the pizza tasted stale and burnt around the crust.
+Output: Poor Quality
+
+Input: I requested garlic bread with extra cheese, but they sent plain salted breadsticks.
+Output: Wrong Item
+
+Input: My lunch order still hasn't reached me even after an hour past the estimated arrival window.
+Output:
+
+Verified new example present in Prompt 2: True

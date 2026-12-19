@@ -1,0 +1,25 @@
+=== Section D (Corrected) — Refund Policy RAG Assistant ===
+Loaded 4 sentence-aligned chunks. Type 'quit' to exit.
+
+Ask a question: Please enter a valid question (or type 'quit' to exit).
+
+Ask a question: 
+[Retrieved Chunks]
+[1] Instant refunds to UPI wallets are credited within 2 hours, while card and net-banking refunds take 3 to 5 business days.
+[2] Cancellations made after the restaurant begins preparation incur a 50 percent food-subtotal fee unless delivery is delayed over 45 minutes. Refund claims raised after 24 hours require manual supervisor review with receipt proof.
+
+[Assembled Prompt]
+System Role: You are a food delivery refund support assistant.
+
+Context:
+[1] Instant refunds to UPI wallets are credited within 2 hours, while card and net-banking refunds take 3 to 5 business days.
+[2] Cancellations made after the restaurant begins preparation incur a 50 percent food-subtotal fee unless delivery is delayed over 45 minutes. Refund claims raised after 24 hours require manual supervisor review with receipt proof.
+
+Question: How long do UPI refunds take?
+
+Instruction: Answer ONLY using the provided context above. If the answer is not in the context, reply exactly 'I don't know.'.
+
+[Simulated Answer]
+Placeholder Answer: Missing-item claims filed within 2 hours qualify for a full item-level refund; UPI settles in 2 hours and cards in 3 to 5 business days.
+
+Ask a question: Goodbye!

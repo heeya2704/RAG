@@ -1,0 +1,85 @@
+=== Section C — Mini Capstone: Food Delivery Help Desk Chatbot ===
+Loaded policy (550 words) -> 7 chunks. Loading embeddings...
+
+Menu:
+  1. Ask a policy question via RAG
+  2. Classify a complaint using few-shot prompting
+  3. Exit
+Select an option (1/2/3): Invalid choice. Please enter 1, 2, or 3.
+
+Menu:
+  1. Ask a policy question via RAG
+  2. Classify a complaint using few-shot prompting
+  3. Exit
+Select an option (1/2/3): Enter your policy question: Error: Question cannot be empty. Please type a policy question.
+Enter your policy question: 
+--- Retrieved Context (Top 3 Chunks) ---
+[1] timestamped delivery photo at the customer's apartment gate or front door. 2. Refund Eligibility and Settlement Timelines Customers are eligible for full or partial refunds when reporting missing items, wrong items delivered, spoiled or contaminated food, or severely spilled packaging within 2 hours of marked delivery. For missing items, the platform refunds 100 percent of the item price along with proportional GST and packaging charges. When an entirely wrong order arrives, a full refund of the order value is issued without requiring the customer to return the incorrect food package. Poor food quality claims—such as burnt dishes, sour dairy, or
+
+[2] changes require cancelling and re-ordering. 4. Customer Support Escalation and Account Fairness Support agents must verify order ID, delivery timestamp, and restaurant preparation logs before finalizing any refund or replacement decision. Repeat abuse of false missing-item claims exceeding 4 unverified claims in 30 days triggers manual photo-and-PIN verification on future deliveries. Verified account holders can reach 24/7 live chat or phone support at 1800-555-0199 for urgent allergen or safety escalations.
+
+[3] without requiring the customer to return the incorrect food package. Poor food quality claims—such as burnt dishes, sour dairy, or undercooked meat—require at least one clear photograph showing the defect and packaging label. Instant refunds to platform wallet balances or UPI settle within 2 hours, whereas credit card, debit card, and net-banking refunds settle in 3 to 5 business days. Claims raised between 2 hours and 24 hours after delivery undergo manual support supervisor audit within 12 hours, and requests submitted after 24 hours are ineligible unless a documented payment double-debit occurred. 3. Order Cancellation and Modification Rules Customers may
+
+--- Complete Assembled RAG Prompt ---
+System Role: You are a helpful, policy-compliant food delivery help desk agent.
+
+Retrieved Policy Context:
+[1] timestamped delivery photo at the customer's apartment gate or front door. 2. Refund Eligibility and Settlement Timelines Customers are eligible for full or partial refunds when reporting missing items, wrong items delivered, spoiled or contaminated food, or severely spilled packaging within 2 hours of marked delivery. For missing items, the platform refunds 100 percent of the item price along with proportional GST and packaging charges. When an entirely wrong order arrives, a full refund of the order value is issued without requiring the customer to return the incorrect food package. Poor food quality claims—such as burnt dishes, sour dairy, or
+
+[2] changes require cancelling and re-ordering. 4. Customer Support Escalation and Account Fairness Support agents must verify order ID, delivery timestamp, and restaurant preparation logs before finalizing any refund or replacement decision. Repeat abuse of false missing-item claims exceeding 4 unverified claims in 30 days triggers manual photo-and-PIN verification on future deliveries. Verified account holders can reach 24/7 live chat or phone support at 1800-555-0199 for urgent allergen or safety escalations.
+
+[3] without requiring the customer to return the incorrect food package. Poor food quality claims—such as burnt dishes, sour dairy, or undercooked meat—require at least one clear photograph showing the defect and packaging label. Instant refunds to platform wallet balances or UPI settle within 2 hours, whereas credit card, debit card, and net-banking refunds settle in 3 to 5 business days. Claims raised between 2 hours and 24 hours after delivery undergo manual support supervisor audit within 12 hours, and requests submitted after 24 hours are ineligible unless a documented payment double-debit occurred. 3. Order Cancellation and Modification Rules Customers may
+
+Customer Question: What is the refund rule for missing items?
+
+Instruction: Answer strictly using the retrieved policy context above. If the answer is not present, reply with 'I don't know.' and offer human escalation.
+
+Menu:
+  1. Ask a policy question via RAG
+  2. Classify a complaint using few-shot prompting
+  3. Exit
+Select an option (1/2/3): Enter the customer complaint text: Error: Complaint text cannot be blank. Please enter the customer's complaint.
+Enter the customer complaint text: 
+--- Few-Shot Classification Prompt ---
+Classify the customer complaint into one of: 'Late Delivery', 'Wrong Item', 'Missing Item', 'Poor Quality'.
+
+Input: My dinner order arrived 50 minutes past the estimated time and the food was lukewarm.
+Output: Late Delivery
+
+Input: The rider kept circling two blocks away and delivered my lunch over an hour late.
+Output: Late Delivery
+
+Input: I ordered a vegetarian paneer wrap, but the box contained a chicken burger instead.
+Output: Wrong Item
+
+Input: The restaurant sent iced coffee instead of the masala chai listed on my receipt.
+Output: Wrong Item
+
+Input: Two samosas and the mango lassi I paid for were completely missing from the sealed bag.
+Output: Missing Item
+
+Input: Only the main curry arrived; the garlic naans were left out of the package.
+Output: Missing Item
+
+Input: The french fries were soggy, cold, and the pizza crust tasted burnt and stale.
+Output: Poor Quality
+
+Input: The soup container leaked inside the bag and the noodles smelled sour.
+Output: Poor Quality
+
+Input: The fries were cold and soggy and the burger smelled burnt.
+Output:
+
+--- Classification Result ---
+Predicted Category: Poor Quality
+Closest Matching Example (L2=0.3728): 'The french fries were soggy, cold, and the pizza crust tasted burnt and stale.' [Poor Quality]
+
+Menu:
+  1. Ask a policy question via RAG
+  2. Classify a complaint using few-shot prompting
+  3. Exit
+Select an option (1/2/3): 
+=== Session Summary ===
+Policy questions asked: 1
+Complaints classified:  1
+Session log saved to:   C:\Users\heeya\OneDrive\Documents\TOPS\RAG\RAG_Project\Assesment\Section_C\session_log.txt

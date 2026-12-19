@@ -1,0 +1,8 @@
+[2026-12-19 14:45:48] MODE=RAG
+QUERY: What is the refund rule for missing items?
+OUTPUT: Retrieved 3 chunks; top_chunk='timestamped delivery photo at the customer's apartment gate or front door. 2. Refund Eligi...'
+------------------------------------------------------------
+[2026-12-19 14:45:49] MODE=Classify
+QUERY: The fries were cold and soggy and the burger smelled burnt.
+OUTPUT: Category=Poor Quality | Closest='The french fries were soggy, cold, and the pizza crust tasted burnt and stale.'
+------------------------------------------------------------

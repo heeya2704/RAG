@@ -1,0 +1,3 @@
+# Section D — 3–4 Line Debug & Improvement Note
+
+The AI's original script split `refund_policy.txt` at fixed 25-word slices, which cut policy rules mid-sentence, crashed or returned `-1` indices if `index.ntotal < 2`, omitted strict context-only grounding (`"I don't know"`), and checked `user_question == "quit"` without `.strip().lower()`. I replaced the word slicer with sentence-aligned chunking (`split_into_sentence_chunks`), guarded FAISS search with `k = min(2, index.ntotal)` and `i != -1`, added explicit context-only and `"I don't know."` instructions to the prompt, and normalized input with `.strip()` plus empty-query validation.

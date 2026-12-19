@@ -1,0 +1,15 @@
+=== Section B - Task 3: Semantic Search Over Restaurant FAQs ===
+
+Total FAQs: 6 | FAISS index size (ntotal): 6
+
+Query: 'How do I get money back?'
+  Top 1 (L2=1.1748): Refund Policy: Full or partial refunds are issued to the original payment method within 3 to 5 business days for verified missing or damaged items.
+  Top 2 (L2=1.2951): Contact Support: Reach our 24/7 customer care desk via in-app live chat or by calling the toll-free helpline 1800-555-0199.
+
+Query: 'Can I swap a dish after placing my order?'
+  Top 1 (L2=0.6522): Item Substitution: You can request a dish swap or ingredient modification by calling the restaurant partner before kitchen preparation begins.
+  Top 2 (L2=1.1479): Order Cancellation: Orders can be cancelled without penalty within 2 minutes of placement before the restaurant starts cooking.
+
+Query: 'How do I speak to someone at helpdesk?'
+  Top 1 (L2=1.1587): Contact Support: Reach our 24/7 customer care desk via in-app live chat or by calling the toll-free helpline 1800-555-0199.
+  Top 2 (L2=1.6548): Item Substitution: You can request a dish swap or ingredient modification by calling the restaurant partner before kitchen preparation begins.

@@ -1,0 +1,28 @@
+=== Section B - Task 4: RAG-Powered Food Delivery Policy Q&A Pipeline ===
+
+Policy word count: 340 words
+Total chunks (chunk_size=100, overlap=20): 4
+
+--- Retrieved Chunks (Top 3) ---
+Chunk 1: is delayed more than 25 minutes past the maximum promised window, customers automatically receive a priority delay voucher worth Rs 75 valid for 14 days. Refund Rules for Missing, Wrong, or Damaged Items Customers reporting a missing item, wrong dish, or spilled packaging within 2 hours of marked delivery are eligible for an instant refund or free replacement. For missing items, the exact item price plus proportional GST and packaging charges are credited back automatically once the photo verification check passes. When a completely wrong order is delivered, a full refund of the order total is approved and the customer
+
+Chunk 2: passes. When a completely wrong order is delivered, a full refund of the order total is approved and the customer does not need to return the incorrect package. Refunds to UPI wallets settle within 2 hours, whereas credit card, debit card, and net-banking refunds settle within 3 to 5 business days. Claims raised after 24 hours of delivery require manual supervisor review and supporting receipt evidence. Order Cancellation and Modification Policy Customers may cancel an order free of charge within 120 seconds of placing it, provided the partner kitchen has not yet clicked Accept and Begin Prep. Once preparation starts,
+
+Chunk 3: 120 seconds of placing it, provided the partner kitchen has not yet clicked Accept and Begin Prep. Once preparation starts, a cancellation fee equal to 50 percent of the food subtotal applies to compensate the restaurant for ingredients already cooked, unless the delay exceeds 45 minutes past the promised dispatch time. If the restaurant cancels an order due to stock-out or kitchen closure, 100 percent of the paid amount—including delivery and platform fees—is refunded immediately along with an apology credit of Rs 50. Address changes after rider pickup are allowed only within a 1.5-kilometer radius of the original drop pin.
+
+--- Assembled RAG Prompt ---
+System Role: You are a helpful food delivery policy assistant.
+
+Context:
+[1] is delayed more than 25 minutes past the maximum promised window, customers automatically receive a priority delay voucher worth Rs 75 valid for 14 days. Refund Rules for Missing, Wrong, or Damaged Items Customers reporting a missing item, wrong dish, or spilled packaging within 2 hours of marked delivery are eligible for an instant refund or free replacement. For missing items, the exact item price plus proportional GST and packaging charges are credited back automatically once the photo verification check passes. When a completely wrong order is delivered, a full refund of the order total is approved and the customer
+
+[2] passes. When a completely wrong order is delivered, a full refund of the order total is approved and the customer does not need to return the incorrect package. Refunds to UPI wallets settle within 2 hours, whereas credit card, debit card, and net-banking refunds settle within 3 to 5 business days. Claims raised after 24 hours of delivery require manual supervisor review and supporting receipt evidence. Order Cancellation and Modification Policy Customers may cancel an order free of charge within 120 seconds of placing it, provided the partner kitchen has not yet clicked Accept and Begin Prep. Once preparation starts,
+
+[3] 120 seconds of placing it, provided the partner kitchen has not yet clicked Accept and Begin Prep. Once preparation starts, a cancellation fee equal to 50 percent of the food subtotal applies to compensate the restaurant for ingredients already cooked, unless the delay exceeds 45 minutes past the promised dispatch time. If the restaurant cancels an order due to stock-out or kitchen closure, 100 percent of the paid amount—including delivery and platform fees—is refunded immediately along with an apology credit of Rs 50. Address changes after rider pickup are allowed only within a 1.5-kilometer radius of the original drop pin.
+
+User Question: What is the refund policy for missing items?
+
+Instruction: Answer ONLY using the provided context blocks above. If the answer is not present in the context, say 'I don't know'.
+
+--- Simulated Placeholder Output ---
+Simulated Answer: If you report a missing item within 2 hours of delivery and photo verification passes, you receive an instant refund (or free replacement) covering the exact item price plus proportional GST and packaging charges. UPI wallet refunds settle within 2 hours, and card or net-banking refunds settle in 3 to 5 business days.
